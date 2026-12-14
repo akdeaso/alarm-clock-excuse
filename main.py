@@ -10,8 +10,8 @@ import sys
 
 ENTRY = (
     "At 6:52 a.m. you whispered 'Sarah' in your sleep, with your "
-    "wife Emma asleep beside you. I stayed silent - I have bells, "
-    "not a marriage to end."
+    "wife Emma asleep beside you. I stayed silent — I have two "
+    "bells, not a marriage to end."
 )
 
 MAX_CHARS = 200
